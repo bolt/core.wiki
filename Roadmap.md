@@ -1,6 +1,7 @@
 ## Milestone: Alpha 1
 ::Key feature: Have a MVP, working setup::
 * Create Vue Components for all Field Types #132
+* Make Backend multilingual #136
 * Make Setcontent work #41
 * Make Taxonomies work #164
 * Make Relations work #163
