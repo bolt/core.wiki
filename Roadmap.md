@@ -6,7 +6,7 @@
 * Make Taxonomies work #164
 * Make Relations work #163
 * Add unit testing scaffolding #168
-* improve DX
+* improve DX #152
 
 ## Milestone: Alpha 2
 * Make Widgets and Snippets #135 (more places for them than it was in v3)
