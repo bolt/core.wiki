@@ -15,7 +15,7 @@
 * good event system
 * more elastic relations between content types (multiple relations to same content type but with different names or at least multiple sortable and limitable)
 * make "setcontent" less magical
-* make "Content" less magical #151
+* make "Content" less magical #182
 
 ## Milestone: Alpha 3
 * Make "Extensions" work
