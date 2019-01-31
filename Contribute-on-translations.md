@@ -18,7 +18,7 @@ Add the same new locale to `config/services.yaml`
 ```yaml
 parameters:
     …
-    app_locales: en|nl|nl_NL|nl_BE|es|ee|fr|de|pl|it|pt_BR
+    app_locales: en|nl|es|fr|de|pl|it|pt_BR
 ```
 
 Note: Before Bolt 4 stable is released, we'll make it so you'll only need to add it in one location.
