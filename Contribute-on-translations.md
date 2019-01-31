@@ -15,10 +15,9 @@ You can use either an [ISO 639-1][iso639] language code, like `nl`, or an ISO 63
 
 Add the same new locale to `config/services.yaml`
 
-```
+```yaml
 parameters:
-    locale: 'en'
-    # This parameter defines the codes of the locales (languages) enabled in the application
+    …
     app_locales: en|nl|nl_NL|nl_BE|es|ee|fr|de|pl|it|pt_BR
 ```
 
