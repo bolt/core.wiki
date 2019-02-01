@@ -23,6 +23,10 @@ parameters:
 
 Note: Before Bolt 4 stable is released, we'll make it so you'll only need to add it in one location.
 
+Finally, go to the page to edit your profile, and select your new locale: 
+
+
+
 
 [sfdocs]: https://symfony.com/doc/current/translation.html
 [iso639]: https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes
