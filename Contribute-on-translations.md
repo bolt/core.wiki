@@ -70,4 +70,4 @@ We're using [Localize.biz][loco] to manage the translations. If you have an acco
 [iso3166]: https://en.wikipedia.org/wiki/ISO_3166-1#Current_codes
 [poedit]: https://poedit.net
 [virtaal]: http://virtaal.translatehouse.org/?id=virtaal/index
-[loco]: https://localize.biz
+[loco]: https://localise.biz
