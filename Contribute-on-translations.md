@@ -59,10 +59,10 @@ Navigate to the "Edit Translations" page, found under 'Maintenance' > 'Translati
 
 After updating the file(s), make a Pull Request to get your contributed translations into the Bolt 4 core.
 
-Using Loco / Localize.biz
+Using Loco / Localise.biz
 -------------------------
 
-We're using [Localize.biz][loco] to manage the translations. If you have an account on that service, and wish to help out managing the translations, ping me (Bob) on Slack, and we'll get you set up. 
+We're using [Localise.biz][loco] to manage the translations. If you have an account on that service, and wish to help out managing the translations, ping me (Bob) on Slack, and we'll get you set up. 
 
 
 [sfdocs]: https://symfony.com/doc/current/translation.html
