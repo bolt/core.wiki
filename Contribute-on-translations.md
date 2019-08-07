@@ -50,6 +50,11 @@ Editing the `xlf` files
 
 You can edit the `xlf` files directly, located in the `translations/` folder in your project root. You can do this in your text-editor of choice, or using an Open Source tool like Using [Poedit][poedit] or [Virtaal][virtaal].
 
+If you don't find your language `xlf` file you can create - or update if just partial definitions you have in - with the following command in your project root folder.
+
+```#> bin/console translation:update --dump-messages --force <lng>```
+where *lng* is your requested locale, as **de**, **en**, etc.
+
 After updating the file(s), make a Pull Request to get your contributed translations into the Bolt 4 core.
 
 From the Bolt interface
