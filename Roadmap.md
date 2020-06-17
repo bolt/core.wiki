@@ -1,1 +1,1 @@
-See: https://roadmap.bolt.cm for an updated version
+See: https://roadmap.boltcms.io for an updated version
