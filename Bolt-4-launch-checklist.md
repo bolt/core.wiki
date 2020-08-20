@@ -1,6 +1,6 @@
-# Bolt 4 needs to be done 
+Bolt 4 needs to be done 
 
- - [ ] Documentation needs to be finished
+- [ ] Documentation needs to be finished
 	- [ ] Extensions need a close look, parts missing, probably
 	- [ ] “Updating Bolt” is outdated
 	- [ ] Go over entire docs, make new screenshots
@@ -11,8 +11,19 @@
 - [ ] Make “News” section on boltcms.io
 	- [ ] Prepare nice blogpost 
 - [ ] Think about “marketing” strategy (reddit, submit to places, Twitter)
+	- [ ] Medium
+	- [ ] Reddit
+	- [ ] Twitter
+	- [ ] LinkedIn
+	- [ ] ProductHunt
+	- [ ] https://github.com/sindresorhus/awesome
+	- [ ] https://www.opensourcecms.com/
+	- [ ] https://awesomeopensource.com/categories/content-management
+	- [ ] https://github.com/ripienaar/free-for-dev#cms
+	- [ ] https://en.wikipedia.org/wiki/List_of_content_management_systems
+	- [ ] Newsletters?
+ 
 - [ ] Do security check
-
 # Maybe if we have time
 
 - [ ] Tweak extensions.boltcms.io
