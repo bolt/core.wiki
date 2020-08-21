@@ -4,10 +4,10 @@ Bolt 4 needs to be done
 	- [ ] Extensions need a close look, parts missing, probably
 	- [ ] “Updating Bolt” is outdated
 	- [ ] Go over entire docs, make new screenshots
-- [ ] New Theme needs to be finished -> Derk 
+- [ ] New Theme needs to be finished -> Derk ([see milestone](https://github.com/bolt/themes/milestone/1))
 - [ ] Redactor and Article need to have a bit of docs -> Bob
 - [ ] Redactor and Article should be added to `bolt/project` by default -> Bob
-- [ ] The “Bolt 4.0.0 stable” Milestone should be empty . See[Bolt 4 roadmap](https://roadmap.boltcms.io/)
+- [ ] The “Bolt 4.0.0 stable” Milestone should be empty . See [Bolt 4 roadmap](https://roadmap.boltcms.io/)
 - [ ] Make “News” section on boltcms.io
 	- [ ] Prepare nice blogpost 
 - [ ] Think about “marketing” strategy (reddit, submit to places, Twitter)
