@@ -32,6 +32,7 @@ Bolt 4 needs to be done
 # Actual go-live
 
 - [ ] Tag 4.0.0 final
+	- [ ] Update GeneralParser.php to set base-2020 as default theme.
 - [ ] Tag `bolt/project` as stable (with “minimum stability” to stable)
 - [ ] Switch docs to 4.0 as default
 - [ ] (Switch to boltcms.io as primary domain)
