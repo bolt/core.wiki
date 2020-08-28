@@ -1,9 +1,9 @@
 Bolt 4 needs to be done 
 
 - [ ] Documentation needs to be finished
-	- [ ] Extensions need a close look, parts missing, probably
+	- [x] Extensions need a close look, parts missing, probably
 	- [ ] “Updating Bolt” is outdated
-	- [ ] Go over entire docs, make new screenshots
+	- [x] Go over entire docs, make new screenshots
 - [ ] New Theme needs to be finished -> Derk ([see milestone](https://github.com/bolt/themes/milestone/1))
 - [x] Redactor and Article need to have a bit of docs -> Bob
 - [x] Redactor and Article should be added to `bolt/project` by default -> Bob
