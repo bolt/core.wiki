@@ -8,7 +8,7 @@ Bolt 4 needs to be done
 - [x] Redactor and Article need to have a bit of docs -> Bob
 - [x] Redactor and Article should be added to `bolt/project` by default -> Bob
 - [ ] The “Bolt 4.0.0 stable” Milestone should be empty . See [Bolt 4 roadmap](https://roadmap.boltcms.io/)
-- [ ] Make “News” section on boltcms.io -> Bob
+- [x] Make “News” section on boltcms.io -> Bob
 	- [ ] Prepare nice blogpost -> Anne / Ivo
 - [ ] Think about “marketing” strategy (reddit, submit to places, Twitter)
 	- [ ] Medium
@@ -27,7 +27,7 @@ Bolt 4 needs to be done
 
 # Maybe if we have time
 
-- [ ] Tweak extensions.boltcms.io
+- [x] Tweak extensions.boltcms.io
 
 # Actual go-live
 
