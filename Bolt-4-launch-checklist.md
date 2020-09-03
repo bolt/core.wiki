@@ -22,6 +22,8 @@ Bolt 4 needs to be done
 	- [ ] https://github.com/ripienaar/free-for-dev#cms
 	- [ ] https://en.wikipedia.org/wiki/List_of_content_management_systems
 	- [ ] Newsletters?
+- [ ] Make sure extensions.boltcms.io updates properly (see [here](https://extensions.boltcms.io/package/bobdenotter-conimex))
+- [ ] Fix multilingual import in Conimex extension -> Bob
  
 - [ ] Do security check -> Ivo (Bob)
 
